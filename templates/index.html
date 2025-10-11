@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>🎬 Movie Recommender</h1>
+    <form action="/recommend" method="POST">
+        <input type="text" name="movie" placeholder="Enter a movie name" required>
+        <button type="submit">Recommend</button>
+    </form>
+</body>
+</html>
